@@ -1,0 +1,33 @@
+# Limitations and Unfinished Features
+
+## Current limitations
+
+- Only a two-dimensional `Matrix` abstraction exists.
+- The element type is fixed to `float`.
+- No vector abstraction exists yet.
+- No matrix arithmetic exists yet.
+- No matrix-vector multiplication exists yet; this is the next milestone.
+- No dense layer exists yet.
+- No activation functions exist yet.
+- No model file format or loader exists yet.
+- No Python-trained model is connected to the C++ project.
+- No FP32 end-to-end inference exists yet.
+- No quantisation exists yet.
+- No benchmarks have been run yet.
+- The first tests use a small dependency-free test harness rather than a
+  general testing framework.
+
+## Deliberately deferred
+
+- Arbitrary-rank tensors
+- Matrix views and slicing
+- Broadcasting
+- Automatic differentiation
+- GPU support
+- SIMD optimisation
+- Multithreading
+- Binary model serialisation
+- Per-channel quantisation
+
+These features are deferred to keep the early implementation focused on
+first-principles correctness.

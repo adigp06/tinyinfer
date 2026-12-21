@@ -6,7 +6,8 @@ quantisation, and performance from first principles.
 
 ## Current status
 
-Milestone 1 contains a small row-major `Matrix` type with:
+Milestone 1 is complete locally. It contains a small row-major `Matrix`
+type with:
 
 - positive row and column dimensions;
 - zero-initialised contiguous `float` storage;
@@ -27,3 +28,11 @@ ctest --test-dir build --output-on-failure
 ```
 
 The project currently requires a C++17 compiler and CMake 3.16 or newer.
+
+## Project records
+
+- [Development log](docs/development_log.md)
+- [Experiments](docs/experiments.md)
+- [Bug record](docs/bugs.md)
+- [Limitations and unfinished features](docs/limitations.md)
+- [Benchmark results](docs/benchmarks.md)
