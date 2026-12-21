@@ -15,5 +15,5 @@ No numerical experiments have been run yet.
 | E007 | Investigate per-channel quantisation | Planned |
 | E008 | Investigate SIMD optimisation after correctness is established | Planned |
 
-Each completed experiment should record its setup, input data, method,
+Each completed experiment will eventually show its setup, input data, method,
 results, interpretation, and limitations.

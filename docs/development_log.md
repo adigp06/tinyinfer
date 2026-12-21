@@ -2,7 +2,6 @@
 
 ## Milestone 1 — Matrix representation
 
-**Status:** Complete locally; understanding checkpoint reviewed.
 
 ### Goal
 
@@ -36,17 +35,6 @@ The project configured, built, and passed its initial matrix test suite:
 ```text
 1/1 test passed
 ```
-
-### Checkpoint outcome
-
-The indexing and matrix-boundary reasoning was already covered during the
-mentoring discussion. The learner chose explicit exceptions for invalid
-access and understood that bounds checking prevents invalid memory access and
-undefined behaviour.
-
-The checkpoint exercises are recorded in
-`docs/milestone-1-checkpoint.md`; the additional negative/fractional-value
-test remains a useful optional exercise rather than a blocker.
 
 ### Next step
 

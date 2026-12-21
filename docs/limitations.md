@@ -1,6 +1,6 @@
 # Limitations and Unfinished Features
 
-## Current limitations
+## Current limitations- Working on them soon
 
 - Only a two-dimensional `Matrix` abstraction exists.
 - The element type is fixed to `float`.
@@ -17,7 +17,7 @@
 - The first tests use a small dependency-free test harness rather than a
   general testing framework.
 
-## Deliberately deferred
+## Ignoring for now - will do later
 
 - Arbitrary-rank tensors
 - Matrix views and slicing
@@ -29,5 +29,5 @@
 - Binary model serialisation
 - Per-channel quantisation
 
-These features are deferred to keep the early implementation focused on
+These features are not of high priority right now so I can keep the early implementation focused on
 first-principles correctness.
