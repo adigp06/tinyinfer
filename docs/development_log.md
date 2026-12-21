@@ -17,8 +17,8 @@ Represent a two-dimensional matrix using owned, contiguous FP32 storage.
 - Zero-initialise newly constructed matrices.
 - Check element access and throw for invalid coordinates.
 - Keep the public interface in `include/` and implementation in `src/`.
-- Use a dependency-free test executable registered with CTest for the first
-  milestone.
+- Use GoogleTest, acquired through CMake `FetchContent`, for unit tests.
+- Register GoogleTest cases with CTest using `gtest_discover_tests`.
 
 ### Mathematical model
 

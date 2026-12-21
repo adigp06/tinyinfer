@@ -9,6 +9,15 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 include(CTest)
 enable_testing()
 
+include(FetchContent)
+
+FetchContent_Declare(
+    googletest
+    URL https://github.com/google/googletest/archive/refs/tags/v1.14.0.zip
+)
+
+FetchContent_MakeAvailable(googletest)
+
 add_library(tinyinfer
     src/matrix.cpp
 )
@@ -28,7 +37,11 @@ add_executable(matrix_tests
     tests/matrix_tests.cpp
 )
 
-target_link_libraries(matrix_tests PRIVATE tinyinfer)
+target_link_libraries(matrix_tests
+    PRIVATE
+        tinyinfer
+        GTest::gtest_main
+)
 
 target_compile_options(matrix_tests PRIVATE
     -Wall
@@ -36,4 +49,5 @@ target_compile_options(matrix_tests PRIVATE
     -Wpedantic
 )
 
-add_test(NAME matrix_tests COMMAND matrix_tests)
+include(GoogleTest)
+gtest_discover_tests(matrix_tests)
