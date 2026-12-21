@@ -1,0 +1,29 @@
+# TinyInfer
+
+TinyInfer is an educational neural-network inference engine implemented in
+C++. The project focuses on understanding numerical representation,
+quantisation, and performance from first principles.
+
+## Current status
+
+Milestone 1 contains a small row-major `Matrix` type with:
+
+- positive row and column dimensions;
+- zero-initialised contiguous `float` storage;
+- checked element access and mutation;
+- a dependency-free test executable registered with CTest.
+
+Dense layers, model loading, FP32 inference, quantisation, and benchmarks are
+not implemented yet.
+
+## Build and test
+
+From the project root:
+
+```bash
+cmake -S . -B build
+cmake --build build
+ctest --test-dir build --output-on-failure
+```
+
+The project currently requires a C++17 compiler and CMake 3.16 or newer.
