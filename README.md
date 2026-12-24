@@ -6,13 +6,14 @@ quantisation, and performance from first principles.
 
 ## Current status
 
-Milestone 1 is complete locally. It contains a small row-major `Matrix`
+Milestone 2 is complete locally. It contains a small row-major `Matrix`
 type with:
 
 - positive row and column dimensions;
 - zero-initialised contiguous `float` storage;
 - checked element access and mutation;
-- a dependency-free test executable registered with CTest.
+- matrix-vector multiplication with input-shape validation;
+- a GoogleTest executable registered with CTest.
 
 Dense layers, model loading, FP32 inference, quantisation, and benchmarks are
 not implemented yet.

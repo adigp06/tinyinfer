@@ -16,6 +16,10 @@ public:
     float at(std::size_t row, std::size_t column) const;
     void set(std::size_t row, std::size_t column, float value);
 
+    // Multiply this matrix by a column vector: output = matrix * input.
+    // The input length must match the matrix column count.
+    std::vector<float> multiply(const std::vector<float>& input) const;
+
 private:
     std::size_t flat_index(std::size_t row, std::size_t column) const;
 

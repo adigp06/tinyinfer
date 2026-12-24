@@ -6,8 +6,8 @@ No numerical experiments have been run yet.
 
 | ID | Experiment | Status |
 |---|---|---|
-| E001 | Verify row-major indexing with hand-calculated matrices | Planned |
-| E002 | Compare matrix-vector multiplication with a Python reference | Planned |
+| E001 | Verify row-major indexing with hand-calculated matrices | Complete |
+| E002 | Compare matrix-vector multiplication with a Python reference | Next |
 | E003 | Compare FP32 C++ output against Python output | Planned |
 | E004 | Measure quantisation error for symmetric INT8 | Planned |
 | E005 | Compare symmetric and asymmetric INT8 accuracy | Planned |

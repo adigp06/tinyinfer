@@ -4,9 +4,11 @@
 
 - Only a two-dimensional `Matrix` abstraction exists.
 - The element type is fixed to `float`.
-- No vector abstraction exists yet.
-- No matrix arithmetic exists yet.
-- No matrix-vector multiplication exists yet; this is the next milestone.
+- No vector abstraction exists yet; matrix-vector multiplication currently
+  accepts `std::vector<float>` directly.
+- No general matrix arithmetic exists yet.
+- Matrix-vector multiplication is implemented, but it is not yet wrapped in a
+  dense or affine layer.
 - No dense layer exists yet.
 - No activation functions exist yet.
 - No model file format or loader exists yet.
